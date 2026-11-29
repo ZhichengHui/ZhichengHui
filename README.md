@@ -6,6 +6,9 @@ I am a PhD student at the <a href="https://www.ed.ac.uk/">University of Edinburg
 Previously, I was a research intern at <a href="https://www.inria.fr/en/inria-paris-centre">Inria Paris</a>, supervised by <a href="https://pauillac.inria.fr/~fpottier/">Prof. François Pottier</a>. Before that, I received my B.Eng. in Information Engineering from <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, where I worked with <a href="https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/caoqinxiang">Prof. Qinxiang Cao</a> on developing a natural language proof assistant.
 
 Articles:
+  <a href="https://arxiv.org/abs/2609.29296">ProofGap: Benchmarking Step-Level Formal Reasoning with Local Obligations Derived from Natural-Language Solutions.</a> arXiv preprint, 2026
+  Lihan Xie, <strong>Zhicheng Hui</strong>, Yingjun Lan, Zhehao Li, Xingzhi Qi, Siyue Huang, Jirui Liu, Chuxiao Zeng, Bohan Zhao, Qinxiang Cao
+
   <a href="https://arxiv.org/abs/2606.24443">Verifiable Auto-Formalization of Mathematics Using a Relaxed Natural Formal Language.</a> arXiv preprint, 2026
   <strong>Zhicheng Hui</strong>, Lihan Xie, Xingzhi Qi, Zhehao Li, Yingjun Lan, Qinxiang Cao
 
@@ -26,5 +29,5 @@ Contact:
   Email: Z.Hui-4 [at] sms [dot] ed [dot] ac [dot] uk
   GitHub: <a href="https://github.com/ZhichengHui">https://github.com/ZhichengHui</a>
 
-Last updated: 2026-09-15
+Last updated: 2026-11-28
 </pre>
